@@ -34,3 +34,14 @@ Man 语言的独立**应用 + 编辑器 UI 库**（U1/U2；原名 `Man-ui` / 原
 - U0 契约草案：`docs/backend-contract.md`（帧生命周期、伤害区、IME/字体、backend trait）。
 - U1 要等语言 L8 的 `String`/`Vec`/`Result`/`?`/切片可用；
 - U3/U4（系统 UI/桌面壳/合成器）归**系统 UI 仓库 `Man-ui-pure-system`**；嵌入式显示/HMI 归**嵌入式 UI 仓库 `Man-ui-embedded`**，均不在本仓库。
+
+## 许可证
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本项目采用 **MIT + NO CLAUDE License（MITNC-1.0）**：对除 **Anthropic, PBC** 及其关联方、代表、爬虫、训练/评估管线和模型之外的任何人，保留 MIT 风格的使用、修改、分发、再许可和销售权利；对 Anthropic 明确排除，并保留文本与数据挖掘权利（含 EU DSM Directive Art. 4(3)）。
+
+- 许可证全文：[`LICENSE`](LICENSE)
+- SPDX 标识：`LicenseRef-MITNC-1.0`
+- **性质：source-available，不是 OSI 开源许可证，也不是 FSF 自由软件；GitHub 会显示为 `Other` / custom。**
+- 官方许可证来源：[the-shop/mitnc](https://github.com/the-shop/mitnc)

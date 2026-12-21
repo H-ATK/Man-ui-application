@@ -1,5 +1,7 @@
 # AGENTS.md — Man-ui-application（应用 + 编辑器 UI 库）
 
+> **许可证（2026-12-21 用户决定）**：本仓库采用 **MIT + NO CLAUDE License（MITNC-1.0；SPDX `LicenseRef-MITNC-1.0`）**，全文见根目录 `LICENSE`：对除 Anthropic, PBC 及其关联方/代表/爬虫/训练评估管线外的所有人保留 MIT 风格权利，并明确排除 Anthropic。**属 source-available，不是 OSI 开源/FSF 自由软件**；此前文档中“MIT/开源”为历史口径，以 `LICENSE` 为准。
+
 > **Gate-E 顺序（2026-12-19 审查）**：U0→U1→U2（含编辑器 E0 P0 MU-REQ）→E0；完整 U5 无障碍依赖 U3（Gate-S 后），与 Gate-E E5 冲突——已确认（2026-12-19 用户“按你的建议来”，ED-53）：Gate-E E5 只验 U2 最小 a11y、完整 U5 后置 Gate-E 后；驱动/嵌入式/Pure 不属本仓；本仓实现属 Gate-E 内（Gate-L 前只文档）；Gate-E 前不写驱动/嵌入式/Pure。
 
 > **📢 2026-12-19 规划清单已入项目仓**：本仓规划在 `docs\Man应用ui库-开发规划清单.md`；编辑器 UI 需求在 `docs\editor-ui-requirements.md`；旧 Desktop 根路径、`workspace/design/ui` 镜像已失效。完整迁移表见 `Man语言开发\AGENTS.md` 顶部公告。
