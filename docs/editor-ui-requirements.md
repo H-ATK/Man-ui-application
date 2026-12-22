@@ -158,7 +158,7 @@
 | `lanc 版本` | 点击 → 显示版本/工具链/target（13 章） | CLI |
 | `LSP ●` | 绿=就绪、黄=重启中、红=不可用；点击看日志/重启 | 11 章 |
 | 诊断计数 | 点击 → 打开 Problems 并过滤该级别 | 11 章 |
-| target | 点击 → 目标选择（host/freestanding/cdylib） | 13 章 |
+| target | 点击 → 目标选择（host/freestanding） | 13 章 |
 
 ---
 
