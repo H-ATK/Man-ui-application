@@ -468,3 +468,11 @@ UI 库缺语言能力时，**不要在 UI 库里用 Rust/脚本绕过**；登记
 6. **U5**：无障碍/商店增强。
 
 > 任何一步不绿，不进入下一步；任何“先写控件再补类型/布局”的做法都是返工；**U 代码不先于语言 Gate-L，host backend 不先于 GL-08**。
+
+## 附：D98/D99 UI 库发布包与验证（2026-12-22 用户批准；规划）
+
+- 应用/编辑器 UI 库最终发布物 = **单文件 `.manpkg`**（kind=ui-app；`supported_modes` 为应用/编辑器；源码/IR + 可选目标静态对象 + manifest/签名/SBOM）；**不是文件夹、不是 `.so`**；应用/编辑器静态链接；不复制源码；不发系统/嵌入式 UI。
+- 源码仓存源码/规划/契约；构建产物/`.manpkg` 不提交；`.manpkg` 发 Releases/registry；开发期 `dev-latest`（D52 不打 tag），正式后 semver；单文件便于保存/离线；当前 `docs/release.md` 仍未写、无 registry/发布包。
+- 消费：应用/编辑器项目依赖页选择 `.manpkg`；D97 按 mode/target/kind/`requires` 过滤；`mans.lock` 固定；静态编译/链接；不加载 `.so`；不手加路径；开发期在仓库内可用 path 依赖，但发布消费走 `.manpkg`/registry。
+- 验证（D99）：签名/哈希/发布者；manifest 签名；**整包内容**（所有模块/依赖/预编译对象，不只样例/被调用函数）在 mode+target 下验证；预编译符号/ABI/target/指针宽度/动态依赖检查；禁止宿主 libc/CRT/`.so`、系统/嵌入式 UI、内核/驱动/私有 API、未声明对象；递归依赖；C/asm/unsafe 审计；编译器/链接器/包管理器/CI 一致；失败 fail-closed；“跑一遍库/样例”仅补充、不是支持/安全证明。
+- 现状：本仓只有文档/规划，无实现/发布包；D98/D99 是设计/验收，不是 Gate-L/Gate-E must、不新开 Gate；按 GAP-09/11/12/22、GL-08、D97 与 UI Gate-E/post-Gate-E 阶段落地；当前不宣称可用。
